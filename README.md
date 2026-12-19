@@ -1,6 +1,6 @@
 # S1 – Implementación de infraestructura reproducible con Bicep
 
-**Repositorio:** `Apellido_Nombre_Tarea1`  
+**Repositorio:** `Ramos_Sebastian_Tarea1`  
 **Caso:** Comercial Andina – recuperación de documentos eliminados en Azure Blob Storage.
 
 ## 1. Descripción
@@ -91,9 +91,8 @@ El historial debe reflejar que el segundo cambio modifica el parámetro de `test
 
 ## 7. Evidencias y video
 
-**Resultado esperado:** el snapshot inicial de `test` cambia de 14 a 30 días; el de `dev` permanece en 7 días y su validación no detecta cambios. No se deben observar cambios adicionales en las propiedades de los recursos.
+Grabación Ramos_Sebastian_Tarea1
 
-**Video (máximo 1 minuto):** 
 
 
 ## 8. Despliegue opcional en Azure
