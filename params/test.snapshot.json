@@ -1,9 +1,9 @@
 {
   "predictedResources": [
     {
-      "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/comercial-andina-iac/providers/Microsoft.Storage/storageAccounts/stdevopspsgd46lbxu4sa",
+      "id": "/subscriptions/e7f8c4a9-3696-4f70-aa74-d45d0e269c31/resourceGroups/comercial-andina-iac/providers/Microsoft.Storage/storageAccounts/stdevopsbodh7eviwkr4u",
       "type": "Microsoft.Storage/storageAccounts",
-      "name": "stdevopspsgd46lbxu4sa",
+      "name": "stdevopsbodh7eviwkr4u",
       "apiVersion": "2023-05-01",
       "location": "eastus",
       "sku": {
@@ -23,9 +23,9 @@
       }
     },
     {
-      "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/comercial-andina-iac/providers/Microsoft.Storage/storageAccounts/stdevopspsgd46lbxu4sa/blobServices/default",
+      "id": "/subscriptions/e7f8c4a9-3696-4f70-aa74-d45d0e269c31/resourceGroups/comercial-andina-iac/providers/Microsoft.Storage/storageAccounts/stdevopsbodh7eviwkr4u/blobServices/default",
       "type": "Microsoft.Storage/storageAccounts/blobServices",
-      "name": "stdevopspsgd46lbxu4sa/default",
+      "name": "stdevopsbodh7eviwkr4u/default",
       "apiVersion": "2023-05-01",
       "properties": {
         "deleteRetentionPolicy": {
@@ -35,9 +35,9 @@
       }
     },
     {
-      "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/comercial-andina-iac/providers/Microsoft.Storage/storageAccounts/stdevopspsgd46lbxu4sa/blobServices/default/containers/documentos",
+      "id": "/subscriptions/e7f8c4a9-3696-4f70-aa74-d45d0e269c31/resourceGroups/comercial-andina-iac/providers/Microsoft.Storage/storageAccounts/stdevopsbodh7eviwkr4u/blobServices/default/containers/documentos",
       "type": "Microsoft.Storage/storageAccounts/blobServices/containers",
-      "name": "stdevopspsgd46lbxu4sa/default/documentos",
+      "name": "stdevopsbodh7eviwkr4u/default/documentos",
       "apiVersion": "2023-05-01",
       "properties": {
         "publicAccess": "None"
@@ -46,9 +46,9 @@
   ],
   "diagnostics": [],
   "outputs": {
-    "configuredRetentionDays": 30,
-    "storageAccountId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/comercial-andina-iac/providers/Microsoft.Storage/storageAccounts/stdevopspsgd46lbxu4sa",
-    "storageAccountName": "stdevopspsgd46lbxu4sa",
-    "deployedContainer": "documentos"
+    "storageAccountId": "/subscriptions/e7f8c4a9-3696-4f70-aa74-d45d0e269c31/resourceGroups/comercial-andina-iac/providers/Microsoft.Storage/storageAccounts/stdevopsbodh7eviwkr4u",
+    "deployedContainer": "documentos",
+    "storageAccountName": "stdevopsbodh7eviwkr4u",
+    "configuredRetentionDays": 30
   }
 }
