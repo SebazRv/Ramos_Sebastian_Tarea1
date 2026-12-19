@@ -1,9 +1,9 @@
 {
   "predictedResources": [
     {
-      "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-udla-iac-demo/providers/Microsoft.Storage/storageAccounts/stdevopsjlwvsv65md3ba",
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/comercial-andina-iac/providers/Microsoft.Storage/storageAccounts/stdevopspsgd46lbxu4sa",
       "type": "Microsoft.Storage/storageAccounts",
-      "name": "stdevopsjlwvsv65md3ba",
+      "name": "stdevopspsgd46lbxu4sa",
       "apiVersion": "2023-05-01",
       "location": "eastus",
       "sku": {
@@ -11,7 +11,7 @@
       },
       "kind": "StorageV2",
       "tags": {
-        "proyecto": "diplomado-devops",
+        "proyecto": "ComercialAndina",
         "entorno": "test",
         "responsable": "equipo-estudiante"
       },
@@ -21,11 +21,34 @@
         "allowBlobPublicAccess": false,
         "accessTier": "Hot"
       }
+    },
+    {
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/comercial-andina-iac/providers/Microsoft.Storage/storageAccounts/stdevopspsgd46lbxu4sa/blobServices/default",
+      "type": "Microsoft.Storage/storageAccounts/blobServices",
+      "name": "stdevopspsgd46lbxu4sa/default",
+      "apiVersion": "2023-05-01",
+      "properties": {
+        "deleteRetentionPolicy": {
+          "enabled": true,
+          "days": 30
+        }
+      }
+    },
+    {
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/comercial-andina-iac/providers/Microsoft.Storage/storageAccounts/stdevopspsgd46lbxu4sa/blobServices/default/containers/documentos",
+      "type": "Microsoft.Storage/storageAccounts/blobServices/containers",
+      "name": "stdevopspsgd46lbxu4sa/default/documentos",
+      "apiVersion": "2023-05-01",
+      "properties": {
+        "publicAccess": "None"
+      }
     }
   ],
   "diagnostics": [],
   "outputs": {
-    "storageAccountId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-udla-iac-demo/providers/Microsoft.Storage/storageAccounts/stdevopsjlwvsv65md3ba",
-    "storageAccountName": "stdevopsjlwvsv65md3ba"
+    "configuredRetentionDays": 30,
+    "storageAccountId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/comercial-andina-iac/providers/Microsoft.Storage/storageAccounts/stdevopspsgd46lbxu4sa",
+    "storageAccountName": "stdevopspsgd46lbxu4sa",
+    "deployedContainer": "documentos"
   }
 }
